@@ -217,8 +217,8 @@ special_key_translate_table = {
 }
 
 def _keyDown(key):
-    if key in special_key_translate_table:
-        _specialKeyEvent(key, 'down')
+    if key.upper() in special_key_translate_table:
+        _specialKeyEvent(key.upper(), 'down')
     elif key not in keyboardMapping or keyboardMapping[key] is None:
         return
     else:
@@ -226,8 +226,8 @@ def _keyDown(key):
 
 
 def _keyUp(key):
-    if key in special_key_translate_table:
-        _specialKeyEvent(key, 'up')
+    if key.upper() in special_key_translate_table:
+        _specialKeyEvent(key.upper(), 'up')
     elif key not in keyboardMapping or keyboardMapping[key] is None:
         return
     else:
