@@ -180,7 +180,7 @@ try:
     from pyscreeze import center, pixel, pixelMatchesColor
     
     import pyscreenshot
-    def screenshot(imageFilename: str | bytes | os.PathLike | None = None, region: tuple[int, int, int, int] | None = None) -> PIL.Image.Image:
+    def screenshot(imageFilename, region) -> PIL.Image.Image:
         if region is None:
             bbox = None
         else:
